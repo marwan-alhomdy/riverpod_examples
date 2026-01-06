@@ -1,0 +1,12 @@
+// example_1 => provider
+// example_2 => notifier
+// example_3 => async notifier
+// example_4 => stream provider
+// example_5 => keep alive
+// example_6 => family provider
+// example_7 => update theme by provider
+// example_8 => notifier with select
+// example_9 => provider generator
+// example_10 => Notifier generator
+// example_11 => search player
+// example_12 => Navigation bottom bar
